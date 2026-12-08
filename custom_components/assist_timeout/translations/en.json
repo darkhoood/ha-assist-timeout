@@ -1,0 +1,43 @@
+{
+  "title": "Assist Timeout",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Assist time limit",
+        "description": "Home Assistant stops every Assist request after 5 minutes, which a slow local model can exceed. Pick the new limit. It applies to every browser and every phone app.",
+        "menu_options": {
+          "minutes_10": "10 minutes",
+          "minutes_15": "15 minutes (recommended)",
+          "minutes_20": "20 minutes",
+          "minutes_30": "30 minutes",
+          "minutes_60": "60 minutes"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Assist Timeout is already set up. Use its Configure button to change the limit.",
+      "single_instance_allowed": "Assist Timeout is already set up. Use its Configure button to change the limit."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Assist time limit",
+        "description": "Current limit: {current} minutes (Home Assistant's own limit is 5). Pick the new limit.",
+        "menu_options": {
+          "minutes_10": "10 minutes",
+          "minutes_15": "15 minutes (recommended)",
+          "minutes_20": "20 minutes",
+          "minutes_30": "30 minutes",
+          "minutes_60": "60 minutes"
+        }
+      }
+    }
+  },
+  "services": {
+    "show": {
+      "name": "Show Assist time limit",
+      "description": "Shows the Assist time limit that Home Assistant is using right now, so you can check that Assist Timeout is working."
+    }
+  }
+}
